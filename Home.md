@@ -19,16 +19,17 @@ This wiki will be used to document the instructions to setup this blog (GitHub p
 - hobby
 
 ## Sample set (inspiration for my own blog)
-https://www.cs.mcgill.ca/~jpineau/
-https://www.comp.nus.edu.sg/~anarayan/
-https://hal.elte.hu/flocking/wiki/public/en/projects
-http://www.marcgbellemare.info
-https://riashatislam.com
-https://www.peterhenderson.co
-http://vincent.francois-l.be/
-http://itslab.csce.kyushu-u.ac.jp/~vargas/profile.php
-https://sites.google.com/view/milab/kazushi
-https://fredhohman.com/
+* https://www.cs.mcgill.ca/~jpineau/
+* https://www.comp.nus.edu.sg/~anarayan/
+* https://hal.elte.hu/flocking/wiki/public/en/projects
+* http://www.marcgbellemare.info
+* https://riashatislam.com
+* https://www.peterhenderson.co
+* http://vincent.francois-l.be/
+* http://itslab.csce.kyushu-u.ac.jp/~vargas/profile.php
+* https://sites.google.com/view/milab/kazushi
+* https://fredhohman.com/
+* https://www.itakeshi.net/
 
 ## How to setup Jekyll in Windows
 
