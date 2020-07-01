@@ -13,7 +13,9 @@ Following the instructions on [1].
    5. Append to path substituting X.X with your version
       - `echo 'export PATH="$HOME/.gem/ruby/X.X.0/bin:$PATH"' >> ~/.bash_profile`
       - `echo 'export PATH="$HOME/.gem/ruby/2.6.0/bin:$PATH"' >> ~/.bash_profile`
-   
+   6. Install gems with bundle
+      - `cd Documents/GitHub/maburto00.github.io/`
+      - `bundle install`
 2. Test Jekyll
    1. Change to blog repo
       - `cd Documents/GitHub/maburto00.github.io/`
