@@ -20,6 +20,7 @@ This wiki will be used to document the instructions to setup this blog (GitHub p
 
 ## Sample set (inspiration for my own blog)
 * http://jafermarq.com/research/ (using same template)
+* https://sotets.uk/
 * https://www.cs.mcgill.ca/~jpineau/
 * https://www.comp.nus.edu.sg/~anarayan/
 * https://hal.elte.hu/flocking/wiki/public/en/projects
