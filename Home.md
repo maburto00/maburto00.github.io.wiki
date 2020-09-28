@@ -19,6 +19,7 @@ This wiki will be used to document the instructions to setup this blog (GitHub p
 - hobby
 
 ## Sample set (inspiration for my own blog)
+* https://jacobbuckman.com/
 * https://www.math.ucla.edu/~fei.feng/experience.html
 * https://www.zlatanajanovic.com/research/
 * http://jafermarq.com/research/ (using same template)
